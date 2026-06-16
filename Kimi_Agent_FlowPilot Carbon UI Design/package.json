@@ -1,0 +1,8 @@
+{
+  "name": "kimi-agent-flowpilot-carbon-ui-design-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix app install && npm --prefix app run build"
+  }
+}
